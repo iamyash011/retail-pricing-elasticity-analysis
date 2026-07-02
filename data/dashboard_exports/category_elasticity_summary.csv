@@ -1,0 +1,16 @@
+Category,N_Observations,Avg_Price,Avg_Units_Sold,Total_Revenue,Elasticity_Coefficient,Std_Error,P_Value,CI_Lower,CI_Upper,R_Squared,Elasticity_Band,Significant,Revenue_Share_Pct
+Stationery & Cards,121,1.22,3364.0,324895.83,-1.471,0.4659,0.002066,-2.3945,-0.5474,0.2874,Moderately Elastic,True,2.15
+Signs & Wall Decor,121,2.89,5760.0,1240893.95,-1.3907,0.6375,0.031311,-2.6544,-0.1271,0.2032,Moderately Elastic,True,8.2
+Toys & Games,121,2.94,939.0,219119.79,-1.1317,0.6485,0.08379,-2.4171,0.1537,0.2829,Inconclusive,False,1.45
+Bags & Storage,121,2.4,7047.0,1572837.33,-1.0824,0.7227,0.137124,-2.5148,0.3501,0.1165,Inconclusive,False,10.39
+Kitchen & Dining,121,4.94,3082.0,959503.62,-1.078,0.5543,0.054391,-2.1767,0.0207,0.1405,Inconclusive,False,6.34
+Christmas & Seasonal,120,2.24,3759.0,674463.83,-0.9054,0.3351,0.00801,-1.5696,-0.2412,0.8045,Mildly Elastic,True,4.46
+Lighting,121,3.84,2196.0,584885.16,-0.757,0.4763,0.114914,-1.7011,0.1871,0.1956,Inconclusive,False,3.86
+Candles & Fragrance,121,2.28,5554.0,1048616.99,-0.4337,0.768,0.573372,-1.956,1.0885,0.1468,Inconclusive,False,6.93
+Garden & Outdoor,121,3.82,1492.0,400395.2,-0.3957,0.4354,0.365515,-1.2587,0.4674,0.1441,Inconclusive,False,2.65
+Other,121,3.63,18862.0,4699481.22,-0.3215,0.7116,0.65231,-1.7321,1.089,0.1717,Inconclusive,False,31.04
+Frames & Photo,121,4.73,790.0,324065.83,-0.0189,0.4814,0.968809,-0.9731,0.9354,0.2062,Inconclusive,False,2.14
+Hearts & Romance,121,3.39,3673.0,977317.5,-0.0162,0.5852,0.977954,-1.1763,1.1439,0.2799,Inconclusive,False,6.46
+Mugs & Drinkware,121,2.34,2128.0,425313.25,0.1757,0.5205,0.73629,-0.856,1.2074,0.1069,Inconclusive,False,2.81
+Boxes & Tins,121,3.84,4824.0,1483305.91,0.9863,0.6362,0.123986,-0.2747,2.2473,0.1218,Inconclusive,False,9.8
+Clocks & Watches,121,5.33,461.0,202614.76,1.786,0.5055,0.000605,0.7841,2.788,0.2457,Anomalous (Positive),True,1.34

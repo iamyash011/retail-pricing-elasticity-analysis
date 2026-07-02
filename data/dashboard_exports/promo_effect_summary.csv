@@ -1,0 +1,16 @@
+Category,Treated_Obs,Control_Obs,Avg_Promo_Sales,Avg_NonPromo_Sales,Raw_Sales_Diff,DiD_Lift,DiD_Lift_Pct,P_Value,Significant,Promo_Frequency,Recommendation_Flag
+Bags & Storage,119,2,7035.689075630252,7709.5,,,,,False,0.9834710743801653,Insufficient promo data
+Boxes & Tins,119,2,4797.53781512605,6376.5,,,,,False,0.9834710743801653,Insufficient promo data
+Candles & Fragrance,119,2,5424.18487394958,13275.0,,,,,False,0.9834710743801653,Insufficient promo data
+Christmas & Seasonal,111,9,3964.891891891892,1223.0,,,,,False,0.925,Insufficient promo data
+Clocks & Watches,110,11,468.0,383.0,86.0,0.4509,56.98,0.144512,False,0.909,No significant promo effect
+Frames & Photo,115,6,791.3217391304348,772.5,,,,,False,0.9504132231404959,Insufficient promo data
+Garden & Outdoor,119,2,1498.7310924369747,1078.0,,,,,False,0.9834710743801653,Insufficient promo data
+Hearts & Romance,119,2,3631.9411764705883,6118.5,,,,,False,0.9834710743801653,Insufficient promo data
+Kitchen & Dining,119,2,3069.294117647059,3838.0,,,,,False,0.9834710743801653,Insufficient promo data
+Lighting,118,3,2149.101694915254,4050.0,,,,,False,0.9752066115702479,Insufficient promo data
+Mugs & Drinkware,119,2,2102.9663865546217,3601.5,,,,,False,0.9834710743801653,Insufficient promo data
+Other,119,2,18636.18487394958,32320.0,,,,,False,0.9834710743801653,Insufficient promo data
+Signs & Wall Decor,119,2,5742.596638655462,6794.0,,,,,False,0.9834710743801653,Insufficient promo data
+Stationery & Cards,119,2,3354.3109243697477,3927.5,,,,,False,0.9834710743801653,Insufficient promo data
+Toys & Games,115,6,962.2086956521739,496.1666666666667,,,,,False,0.9504132231404959,Insufficient promo data
